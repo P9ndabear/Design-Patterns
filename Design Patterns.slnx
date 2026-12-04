@@ -2,6 +2,7 @@
   <Project Path="CommandPattern/CommandPattern.csproj" />
   <Project Path="DecoratorPattern/DecoratorPattern.csproj" />
   <Project Path="Design Patterns/Design Patterns.csproj" Id="5f8e39a5-497e-4792-8f03-1e71a8a29e5b" />
+  <Project Path="FacadePattern/FacadePattern.csproj" />
   <Project Path="ObserverPattern/ObserverPattern.csproj" />
   <Project Path="Singleton/SingletonPattern.csproj" />
   <Project Path="StrategyPattern/StrategyPattern.csproj" />
