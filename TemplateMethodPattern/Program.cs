@@ -37,7 +37,7 @@ namespace TemplateMethodPattern
             Display(ducks);
 
             Console.WriteLine("After sorting:");
-            Array.Sort(ducks);
+            Duck.Sort(ducks);
             Display(ducks);
         }
 

@@ -21,5 +21,10 @@ namespace TemplateMethodPattern.CompareTo
         {
             return $"{name} weights {weight}";
         }
+
+        public static void Sort(Duck[] ducks)
+        {
+            Array.Sort(ducks, (d1, d2) => d1.weight.CompareTo(d2.weight));
+        }
     }
 }
